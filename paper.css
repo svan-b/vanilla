@@ -1,0 +1,20 @@
+/* A meeting on paper: printed, saved as a web page, or opened from a link. */
+.paper { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1b1b1b; overflow-wrap: anywhere; }
+.paper h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; }
+.paper .meta { color: #6a6a68; margin: .35rem 0 1.25rem; }
+.paper h2 { font-size: 1.05rem; line-height: 1.35; margin: 1.75rem 0 .5rem; break-after: avoid; }
+.paper p { margin: 0 0 .2rem; }
+.paper ul { margin: 0; padding-left: 1.15rem; }
+.paper li { margin: .3rem 0; break-inside: avoid; }
+.paper .todo { list-style: none; padding: 0; }
+.paper .who { font-weight: 600; margin: 1rem 0 .1rem; break-after: avoid; }
+.paper .who span { font-weight: 400; font-size: .85rem; color: #6a6a68; }
+.paper .over { color: #6a6a68; }
+@media screen and (prefers-color-scheme: dark) {
+  html:has(> body > .paper) { background: #161616; color-scheme: dark; }
+  .paper { color: #ececea; }
+  .paper .meta, .paper .who span, .paper .over { color: #9c9c98; }
+}
+@media print { .paper { max-width: none; padding: 0; font-size: 11pt; } }
+/* Page numbers of its own, in place of the date and web address that browsers add */
+@page { margin: 20mm 18mm; @top-left { content: ""; } @bottom-right { content: counter(page) " of " counter(pages); font: 9pt system-ui, sans-serif; color: #6a6a68; } }
