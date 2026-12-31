@@ -1,0 +1,8 @@
+{
+  "name": "vanilla",
+  "displayName": "Vanilla",
+  "description": "Your meetings in Claude: what was said, decided and promised, with the words it rests on, also while a meeting is still going on",
+  "author": { "name": "Vanilla" },
+  "keywords": ["meetings", "notes", "transcripts", "calls", "action items"],
+  "mcpServers": { "vanilla": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/server.mjs"], "env": { "VANILLA_KEEP": "${CLAUDE_PLUGIN_DATA}" } } }
+}

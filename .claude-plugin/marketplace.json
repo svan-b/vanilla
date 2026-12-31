@@ -1,0 +1,14 @@
+{
+ "name": "vanilla",
+ "description": "Vanilla for Claude",
+ "owner": {
+  "name": "Vanilla"
+ },
+ "plugins": [
+  {
+   "name": "vanilla",
+   "source": "./claude",
+   "description": "Your meetings in Claude: what was said, decided and promised, with the words it rests on, also while a meeting is still going on"
+  }
+ ]
+}

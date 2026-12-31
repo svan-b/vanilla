@@ -1,0 +1,30 @@
+/* The small window of the Mac app, small.js. */
+@font-face { font-family: "V"; src: url(sans.woff2) format("woff2"); font-weight: 100 900; font-display: block; }
+:root { color-scheme: dark; --bg: #1a1b1d; --ink: #fff; --dim: #a6a8ac; --rest: #5d6065; --fill: #333436; --hot: #ff8a58; --dot: #ff6a2b; --on: #17181a; }  /* ink, like everything that is about a recording */
+* { box-sizing: border-box; margin: 0; }
+html, body { background: none; overflow: hidden; }
+body { font: 400 14px/1.4 "V", system-ui, sans-serif; letter-spacing: -.011em; color: var(--ink); -webkit-font-smoothing: antialiased; -webkit-user-select: none; user-select: none; cursor: default; }
+#box { width: max-content; background: var(--bg); border-radius: 14px; padding: 8px 12px 8px 8px; }
+#box.wide { width: 300px; padding: 10px 12px 12px 10px; }
+.top { display: flex; align-items: center; gap: 9px; }
+.top time { font-weight: 600; font-variant-numeric: tabular-nums; }
+.top span { color: var(--dim); font-size: 13px; }
+.top svg { flex: none; }
+.top .away { margin-left: auto; }
+path, circle { fill: none; stroke-linecap: round; stroke-width: 1.4; }
+.rest { stroke: var(--rest); }
+.done { stroke: var(--ink); }
+.hand { stroke: var(--dot); stroke-width: 2.4; }
+.quiet .hand { stroke: var(--rest); }
+button { font: inherit; color: inherit; border: 0; background: var(--fill); border-radius: 9px; min-height: 32px; padding: 0 14px; font-weight: 550; letter-spacing: inherit; }
+button.main { background: var(--ink); color: var(--on); }
+button.away { background: none; min-height: 28px; width: 28px; padding: 0; display: grid; place-items: center; color: var(--dim); }
+button.away path { stroke: currentColor; stroke-width: 1.6; }
+.text { display: flex; gap: 8px; padding: 2px 0 0 4px; }
+.text p { flex: 1; padding: 4px 0; text-wrap: pretty; }
+.bad { color: var(--hot); font-weight: 500; }
+.row { display: flex; gap: 8px; padding: 8px 0 0 2px; }
+input { font: inherit; color: inherit; width: 100%; height: 36px; margin-top: 8px; padding: 0 11px; border: 0; border-radius: 9px; background: var(--fill); outline: 0; -webkit-user-select: text; user-select: text; }
+input::placeholder { color: var(--dim); opacity: 1; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+input:focus-visible { outline: 0; }
